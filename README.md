@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Signal Over Noise
+
+> The most valuable skill of our era is learning how to find the signal inside the noise.
+
+Signal Over Noise is an open-source educational project focused on language learning through discovery, context, visual association, and curiosity instead of pure memorization.
+
+The idea is simple:
+
+Most educational systems ask people to memorize.
+
+This project explores another path:
+
+* Discover patterns
+* Connect ideas
+* Learn through exploration
+* Build understanding naturally
+
+## Vision
+
+Learning should feel like exploration, not obligation.
+
+Signal Over Noise was created from a personal journey of studying languages, technology, cloud computing, software development, and communication while documenting everything publicly.
+
+The goal is to create tools that help people identify meaning, context, and relationships between concepts rather than simply memorizing information.
+
+## Features
+
+* 🌍 Multilingual vocabulary learning
+* 🔊 Audio pronunciation support
+* 🖼️ Visual learning through images
+* 📚 Open-source educational platform
+* 🚀 Built in public
+* 🧠 Learning through context and discovery
+
+## Screenshots
+
+### Home
+
+![Home](./public/screenshot/1.png)
+
+### Learning Experience
+
+![Learning Experience](./public/screenshot/2.png)
+
+## Technology Stack
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
 
 ## Getting Started
 
-First, run the development server:
+Clone the repository:
+
+```bash
+git clone https://github.com/kozenetpro/Signal-Over-Noise.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Building in Public
 
-## Learn More
+This project is part of my public learning journey.
 
-To learn more about Next.js, take a look at the following resources:
+I share:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* Ideas
+* Experiments
+* Challenges
+* Progress
+* Lessons learned
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+through my GAME DAY series.
 
-## Deploy on Vercel
+## Contributing
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Contributions, suggestions, ideas, and feedback are welcome.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+If you believe learning can be more human, accessible, and enjoyable, feel free to contribute.
+
+## Support
+
+If this project helps you or inspires you, consider supporting my work:
+
+☕ Buy Me a Coffee
+
+https://buymeacoffee.com/rubensjeansimon
